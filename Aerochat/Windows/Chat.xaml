@@ -27,7 +27,7 @@
                 <DataTrigger Binding="{Binding IsDM}" Value="True">
                     <Setter Property="Title">
                         <Setter.Value>
-                            <MultiBinding StringFormat="{}{0} &lt;{1}@aerochat.live&gt;">
+                            <MultiBinding StringFormat="{}{0} &lt;{1}@hotmail.com&gt;">
                                 <Binding Path="Recipient.Name" />
                                 <Binding Path="Recipient.Username" />
                             </MultiBinding>
